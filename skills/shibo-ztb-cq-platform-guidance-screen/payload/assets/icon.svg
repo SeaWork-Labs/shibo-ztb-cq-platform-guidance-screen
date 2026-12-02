@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="baseGrad" x1="0" y1="48" x2="0" y2="976" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+    <clipPath id="baseClip">
+      <rect x="48" y="48" width="928" height="928" rx="150" ry="150"/>
+    </clipPath>
+  </defs>
+
+  <!-- base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" ry="150" fill="url(#baseGrad)"/>
+
+  <!-- folded corner (clipped to base) -->
+  <g clip-path="url(#baseClip)">
+    <polygon points="820,48 976,48 976,206" fill="#5C7C93"/>
+    <polygon points="820,48 976,206 820,206" fill="#8FB0C6"/>
+  </g>
+
+  <!-- golden ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" ry="10" fill="#F2C14E"/>
+
+  <!-- top beam (conversion-layer / transverse steel beam) -->
+  <rect x="332" y="300" width="360" height="42" rx="14" ry="14" fill="#FFFFFF"/>
+
+  <!-- two hanging rods (吊杆) -->
+  <rect x="404" y="342" width="16" height="144" rx="8" ry="8" fill="#FFFFFF"/>
+  <rect x="604" y="342" width="16" height="144" rx="8" ry="8" fill="#FFFFFF"/>
+
+  <!-- platform guidance screen -->
+  <rect x="356" y="486" width="312" height="294" rx="30" ry="30" fill="#FFFFFF"/>
+
+  <!-- screen interior: info rows -->
+  <rect x="396" y="528" width="232" height="30" rx="9" ry="9" fill="#1E2E3C"/>
+  <rect x="396" y="574" width="200" height="30" rx="9" ry="9" fill="#1E2E3C"/>
+  <rect x="396" y="620" width="160" height="30" rx="9" ry="9" fill="#1E2E3C"/>
+
+  <!-- screen interior: guidance arrow -->
+  <polygon points="398,676 476,676 476,660 520,700 476,740 476,724 398,724" fill="#1E2E3C"/>
+</svg>
